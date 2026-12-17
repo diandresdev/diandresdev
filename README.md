@@ -15,6 +15,9 @@
   <a href="https://gym-pwa-iota.vercel.app">
     <img src="https://img.shields.io/badge/GymTrack_Live-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="GymTrack Demo" />
   </a>
+  <a href="https://pwa-sigeiu.vercel.app/ingresar">
+    <img src="https://img.shields.io/badge/SIGEIU_Live-38BDF8?style=for-the-badge&logo=vercel&logoColor=0D1117" alt="SIGEIU Demo" />
+  </a>
 </div>
 
 ---
@@ -22,7 +25,7 @@
 ### 👨‍💻 Sobre mí
 - 🎓 Estudiante de **Ingeniería de Sistemas** en la UNAC (Lima, Perú).
 - ⚙️ Construyo APIs REST y backends con **Python, FastAPI y bases de datos relacionales**.
-- 🚀 Enfocado en resolver problemas reales con software en producción y aprendiendo **AI Engineering**.
+- 🚀 Enfocado en resolver problemas reales con software en producción y formación en **AI Engineering**.
 
 ---
 
@@ -38,15 +41,19 @@
 
 - **🏋️ [GymTrack PWA](https://github.com/diandresdev/gym-pwa)** · `En producción` — [Ver Demo](https://gym-pwa-iota.vercel.app)  
   App web instalable para planificar rutinas, registrar series y ver la técnica de cada ejercicio. En uso activo por mí, amigos y familia.  
-  *Stack:* `HTML` `CSS` `JavaScript` `PHP` `PostgreSQL (NeonDB)`
+  *Stack:* `HTML` `CSS` `JavaScript` `PHP` `PostgreSQL (NeonDB)` `Vercel`
+
+- **🏙️ SIGEIU** · `En producción` — [Demo PWA](https://pwa-sigeiu.vercel.app/ingresar) · [Docs API](https://api-sgeiu.onrender.com/docs) · [Repo PWA](https://github.com/diandresdev/PWA-SIGEIU) · [Repo API](https://github.com/diandresdev/API-SIGEIU)  
+  Sistema de reporte de incidencias urbanas que conecta una PWA ciudadana (con fotos, GPS y mapa) directamente a una aplicación de escritorio municipal.  
+  *Stack:* `Python` `FastAPI` `SQL Server` `Docker` `React` `TypeScript`
 
 - **⚙️ GymEngine API** · `En desarrollo`  
   Backend SaaS B2B para administración de gimnasios, construido en equipo con arquitectura modular y base de datos en la nube.  
   *Stack:* `Python` `FastAPI` `PostgreSQL (NeonDB)`
 
-- **🏙️ SIGEIU** — [PWA](https://github.com/diandresdev/PWA-SIGEIU) · [API](https://github.com/diandresdev/API-SGEIU)  
-  Sistema de reporte de incidencias urbanas que conecta una PWA ciudadana (con fotos) directamente a una aplicación de escritorio municipal.  
-  *Stack:* `Python` `TypeScript` `SQL Server`
+- **📚 [Proyecto Apuntes](https://github.com/diandresdev/proyecto-apuntes)**  
+  Plataforma web interactiva para que universitarios centralicen apuntes, PDFs, PPTX e imágenes en un solo lugar.  
+  *Stack:* `Python` `HTML`
 
 ---
 
