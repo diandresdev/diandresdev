@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hola, soy Diego Díaz 👋</h1>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Backend+Developer+%7C+Python+%26+FastAPI;PostgreSQL+%26+SQL+Server;Est.+Ingenier%C3%ADa+de+Sistemas+%40+UNAC" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Est.+Ingenier%C3%ADa+de+Sistemas+%40+UNAC;Python+%7C+SQL+Intermedio;Aprendiendo+Backend+%26+Docker" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -24,16 +24,27 @@
 
 ### 👨‍💻 Sobre mí
 - 🎓 Estudiante de **Ingeniería de Sistemas** en la UNAC (Lima, Perú).
-- ⚙️ Construyo APIs REST y backends con **Python, FastAPI y bases de datos relacionales**.
-- 🚀 Enfocado en resolver problemas reales con software en producción y formación en **AI Engineering**.
+- ⚙️ Trabajo principalmente con **Python** y **SQL intermedio**, y me estoy formando en desarrollo backend y **Docker**.
+- 🚀 Enfocado en resolver problemas reales integrando y desplegando aplicaciones funcionales (apoyándome en herramientas modernas e IA).
 
 ---
 
 ### 🛠️ Stack Tecnológico
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,docker,ts,js,php,git,github&theme=dark" />
-</div>
+**Base actual:**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Intermedio-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**En aprendizaje / usados en proyectos:**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 ---
 
