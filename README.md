@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hola, soy Diego Díaz 👋</h1>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Backend+Developer+%7C+Python+%26+FastAPI;PostgreSQL+%26+SQL+Server;Est.+Ingenier%C3%ADa+de+Sistemas+%40+UNAC" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Backend+Developer+%7C+Python+%26+FastAPI;PostgreSQL+%26+SQL+Server;Est.+Ingenier%C3%ADa+de+Sistemas+%40+UNAC" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -53,6 +53,6 @@
 ### 📊 Actividad en GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diandresdev&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diandresdev&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&hide_rank=true" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diandresdev&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top Languages" />
 </div>
