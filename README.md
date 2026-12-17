@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Diego Diaz 👋
 
-<!--
-**diandresdev/diandresdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería de Sistemas (UNAC, Perú) enfocado en desarrollo backend con Python. Actualmente aprendiendo IA.
 
-Here are some ideas to get you started:
+## Stack
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos destacados
+- **[SIGEIU](https://github.com/diandresdev/PWA-SIGEIU)**: portal ciudadano para reportar incidencias urbanas ([API](https://github.com/diandresdev/API-SGEIU)).
+
+## Contacto
+[LinkedIn](https://www.linkedin.com/in/diego-diaz-backend/) · diandresdiazperalta@gmail.com
